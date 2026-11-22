@@ -907,13 +907,13 @@ a{text-decoration:none;color:inherit}
     <div class="box" style="border-color: var(--vert-client); background: rgba(16,185,129,0.03);">
       <h3 style="font-size: 16px; font-weight: 800; color: var(--vert-client); margin-bottom: 8px;">🌍 Togo, Bénin & International : Dépôt Direct</h3>
       <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 16px; line-height: 1.4;">
-        Utilisateurs du Togo, Bénin et autres pays : copiez l'un de nos numéros officiels ci-dessous, effectuez votre transfert Moov Money ou MTN Money, puis validez votre dépôt.
+        Utilisateurs du Togo, Bénin et autres pays : copiez l'un de nos numéros officiels ci-dessous, effectuez votre transfert Celtiis ou MTN Money, puis validez votre dépôt.
       </p>
 
-      <!-- Numéro 1 International -->
+      <!-- Numéro Celtiis International -->
       <div class="copy-row" style="margin-bottom: 12px; background: rgba(0,0,0,0.4);">
         <div>
-          <div class="lbl" style="color: #60A5FA;">💙 Dépôt Direct International #1</div>
+          <div class="lbl" style="color: #C084FC;">🟣 Celtiis International</div>
           <div class="val" id="numMoovIntl" data-raw="+2290141168884" style="font-size: 15px; color: var(--blanc);">+229 01 41 16 88 84</div>
         </div>
         <button class="copy-btn" data-src="numMoovIntl" onclick="copierDepuis(this)">Copier</button>
@@ -1940,7 +1940,7 @@ function validerRechargeInternationale() {
   const nouvelleRecharge = {
     montant: montant,
     phone: utilisateur ? utilisateur.phone : '',
-    methode: 'Dépôt International (Moov/MTN)',
+    methode: 'Dépôt International (Celtiis/MTN)',
     txId: refTx,
     date: new Date().toISOString(),
     statut: 'En attente'
