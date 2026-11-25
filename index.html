@@ -799,7 +799,7 @@ a{text-decoration:none;color:inherit}
       <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--vert-client); border-radius: 16px; padding: 18px; margin-bottom: 16px; text-align: center;">
         <div style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 6px;">💬 Discuter avec le Service Client</div>
         <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 14px;">Contactez directement notre équipe support sur WhatsApp.</p>
-        <a href="https://wa.me/qr/7I3XRTG5VUYBB1" target="_blank" class="btn vert" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🚀 OUVRIR LE SUPPORT WHATSAPP</a>
+        <a href="https://wa.me/qr/JZYGKM3FM3XTL1" target="_blank" class="btn vert" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🚀 OUVRIR LE SUPPORT WHATSAPP</a>
       </div>
 
       <!-- BOUTON ACCÈS DIRECT GROUPE WHATSAPP -->
@@ -884,48 +884,22 @@ a{text-decoration:none;color:inherit}
 
   <section id="rechargePage" class="page">
     <h2 class="section-title">Recharger mon Solde 💳</h2>
-    <p class="section-sub">Choisissez votre mode de rechargement (Côte d'Ivoire & International Togo / Bénin) :</p>
+    <p class="section-sub">Rechargement International Bénin en priorité, puis Côte d'Ivoire :</p>
     
-    <!-- OPTION 1 : CÔTE D'IVOIRE (JEKO & PAIEMENT DIRECT) -->
-    <div class="box" style="margin-bottom: 20px; border-color: var(--orange);">
-      <h3 style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 12px;">🇨🇮 Côte d'Ivoire : Paiement en Ligne</h3>
-      <div class="field">
-        <label>Montant de la recharge (FCFA)</label>
-        <div style="display:flex; gap:8px; margin-bottom:12px; flex-wrap: wrap;">
-          <button class="btn secondaire" onclick="setRechargeAmount(2500)" style="margin-top:0; padding:10px; flex:1;">2.500 F</button>
-          <button class="btn secondaire" onclick="setRechargeAmount(5500)" style="margin-top:0; padding:10px; flex:1;">5.500 F</button>
-          <button class="btn secondaire" onclick="setRechargeAmount(12500)" style="margin-top:0; padding:10px; flex:1;">12.500 F</button>
-          <button class="btn secondaire" onclick="setRechargeAmount(25000)" style="margin-top:0; padding:10px; flex:1;">25.000 F</button>
-        </div>
-        <input id="rechargeCustomAmount" type="number" placeholder="Ex : 5000" style="background: rgba(0,0,0,0.5); font-weight: 800; color: var(--jaune);">
-      </div>
-
-      <button class="btn accent" onclick="validerEtPayerRecharge()" style="padding:16px;font-size:15px; margin-bottom:10px;">💳 PAYER VIA LE LIEN JEKO</button>
-    </div>
-
-    <!-- OPTION 2 : INTERNATIONAL (TOGO, BÉNIN & AUTRES PAYS) -->
-    <div class="box" style="border-color: var(--vert-client); background: rgba(16,185,129,0.03);">
-      <h3 style="font-size: 16px; font-weight: 800; color: var(--vert-client); margin-bottom: 8px;">🌍 Togo, Bénin & International : Dépôt Direct</h3>
+    <!-- OPTION 1 (EN PREMIER) : RECHARGEMENT INTERNATIONAL BÉNIN (MTN BÉNIN) -->
+    <div class="box" style="margin-bottom: 20px; border-color: var(--vert-client); background: rgba(16,185,129,0.03);">
+      <h3 style="font-size: 16px; font-weight: 800; color: var(--vert-client); margin-bottom: 8px;">🇧🇯 Rechargement International — Bénin (MTN Bénin)</h3>
       <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 16px; line-height: 1.4;">
-        Utilisateurs du Togo, Bénin et autres pays : copiez l'un de nos numéros officiels ci-dessous, effectuez votre transfert Celtiis ou MTN Money, puis validez votre dépôt.
+        Copiez le numéro MTN Bénin ci-dessous, effectuez votre transfert, puis saisissez le montant et la référence pour valider.
       </p>
 
-      <!-- Numéro Celtiis International -->
-      <div class="copy-row" style="margin-bottom: 12px; background: rgba(0,0,0,0.4);">
-        <div>
-          <div class="lbl" style="color: #C084FC;">🟣 Celtiis International</div>
-          <div class="val" id="numMoovIntl" data-raw="+2290141168884" style="font-size: 15px; color: var(--blanc);">+229 01 41 16 88 84</div>
-        </div>
-        <button class="copy-btn" data-src="numMoovIntl" onclick="copierDepuis(this)">Copier</button>
-      </div>
-
-      <!-- Numéro MTN Money International -->
+      <!-- Numéro MTN Bénin -->
       <div class="copy-row" style="margin-bottom: 16px; background: rgba(0,0,0,0.4);">
         <div>
-          <div class="lbl" style="color: var(--jaune);">💛 MTN Money International</div>
-          <div class="val" id="numMtnIntl" data-raw="+2290151879952" style="font-size: 15px; color: var(--blanc);">+229 01 51 87 99 52</div>
+          <div class="lbl" style="color: var(--jaune);">💛 MTN Bénin</div>
+          <div class="val" id="numMtnBenin" data-raw="+2290151879952" style="font-size: 15px; color: var(--blanc);">+2290151879952</div>
         </div>
-        <button class="copy-btn" data-src="numMtnIntl" onclick="copierDepuis(this)">Copier</button>
+        <button class="copy-btn" data-src="numMtnBenin" onclick="copierDepuis(this)">Copier</button>
       </div>
 
       <div class="field">
@@ -939,6 +913,23 @@ a{text-decoration:none;color:inherit}
       </div>
 
       <button class="btn vert" onclick="validerRechargeInternationale()" style="padding:16px;font-size:15px;">✅ J'AI EFFECTUÉ LE TRANSFERT (VALIDER)</button>
+    </div>
+
+    <!-- OPTION 2 (EN DEUXIÈME / EN BAS) : CÔTE D'IVOIRE (JEKO & PAIEMENT DIRECT) -->
+    <div class="box" style="border-color: var(--orange);">
+      <h3 style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 12px;">🇨🇮 Côte d'Ivoire : Paiement en Ligne</h3>
+      <div class="field">
+        <label>Montant de la recharge (FCFA)</label>
+        <div style="display:flex; gap:8px; margin-bottom:12px; flex-wrap: wrap;">
+          <button class="btn secondaire" onclick="setRechargeAmount(2500)" style="margin-top:0; padding:10px; flex:1;">2.500 F</button>
+          <button class="btn secondaire" onclick="setRechargeAmount(5500)" style="margin-top:0; padding:10px; flex:1;">5.500 F</button>
+          <button class="btn secondaire" onclick="setRechargeAmount(12500)" style="margin-top:0; padding:10px; flex:1;">12.500 F</button>
+          <button class="btn secondaire" onclick="setRechargeAmount(25000)" style="margin-top:0; padding:10px; flex:1;">25.000 F</button>
+        </div>
+        <input id="rechargeCustomAmount" type="number" placeholder="Ex : 5000" style="background: rgba(0,0,0,0.5); font-weight: 800; color: var(--jaune);">
+      </div>
+
+      <button class="btn accent" onclick="validerEtPayerRecharge()" style="padding:16px;font-size:15px; margin-bottom:10px;">💳 PAYER VIA LE LIEN JEKO</button>
     </div>
 
     <button class="btn secondaire" onclick="openPage('homePage')" style="margin-top:20px;">RETOUR À L'ACCUEIL</button>
@@ -1940,7 +1931,7 @@ function validerRechargeInternationale() {
   const nouvelleRecharge = {
     montant: montant,
     phone: utilisateur ? utilisateur.phone : '',
-    methode: 'Dépôt International (Celtiis/MTN)',
+    methode: 'Dépôt International (MTN Bénin)',
     txId: refTx,
     date: new Date().toISOString(),
     statut: 'En attente'
