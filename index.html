@@ -567,7 +567,6 @@ a{text-decoration:none;color:inherit}
   <div class="topbar">
     <div class="top-title">Canal Box <span class="badge-vip">VIP 🔒 Officiel</span></div>
     
-    <!-- COMPTEUR DE MEMBRES EN LIGNE (EN TEMPS RÉEL) -->
     <div style="display: flex; align-items: center; gap: 6px; background: rgba(16, 185, 129, 0.15); border: 1px solid var(--vert-client); padding: 5px 10px; border-radius: 20px; font-size: 11px; font-weight: 800; color: var(--succes);">
       <span style="width: 8px; height: 8px; background: var(--succes); border-radius: 50%; display: inline-block; animation: pulseVoice 1.5s infinite;"></span>
       <span id="onlineCountBadge">0 en ligne</span>
@@ -578,7 +577,6 @@ a{text-decoration:none;color:inherit}
 
   <section id="homePage" class="page active">
     
-    <!-- BANDEAU DES MEMBRES ACTUELLEMENT EN LIGNE SUR LE SITE -->
     <div class="home-comments-stream" style="border-color: var(--vert-client); margin-bottom: 20px;">
       <div class="home-comments-header" style="border-bottom-color: rgba(16,185,129,0.2);">
         <div class="home-comments-title" style="color: var(--succes);">🟢 Membres Connectés en Direct</div>
@@ -786,7 +784,6 @@ a{text-decoration:none;color:inherit}
     <button class="btn secondaire" onclick="openPage('viewLinkedPage')">VOIR MON COMPTE LIÉ</button>
   </section>
 
-  <!-- SECTION SERVICE CLIENT & GROUPE WHATSAPP -->
   <section id="servicePage" class="page">
     <div class="service-green-box">
       <div style="text-align:center;margin-bottom:18px">
@@ -795,18 +792,16 @@ a{text-decoration:none;color:inherit}
         <p style="color:var(--texte-gris);font-size:13px;margin-top:4px">Assistance instantanée WhatsApp, groupe officiel & validation de recharges</p>
       </div>
 
-      <!-- BOUTON ACCÈS DIRECT SERVICE CLIENT WHATSAPP -->
       <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--vert-client); border-radius: 16px; padding: 18px; margin-bottom: 16px; text-align: center;">
         <div style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 6px;">💬 Discuter avec le Service Client</div>
         <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 14px;">Contactez directement notre équipe support sur WhatsApp.</p>
-        <a href="https://wa.me/qr/JZYGKM3FM3XTL1" target="_blank" class="btn vert" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🚀 OUVRIR LE SUPPORT WHATSAPP</a>
+        <a href="https://wa.me/message/IBXO4CCYSPBWL1" target="_blank" rel="noopener noreferrer" class="btn vert" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🚀 OUVRIR LE SUPPORT WHATSAPP</a>
       </div>
 
-      <!-- BOUTON ACCÈS DIRECT GROUPE WHATSAPP -->
       <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--jaune); border-radius: 16px; padding: 18px; margin-bottom: 20px; text-align: center;">
         <div style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 6px;">👥 Rejoindre le Groupe WhatsApp VIP</div>
         <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 14px;">Échangez avec la communauté et recevez toutes les actualités.</p>
-        <a href="https://chat.whatsapp.com/CBlYZXLe9um2txk9baGpdh?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" class="btn accent" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🔗 REJOINDRE LE GROUPE OFFICIEL</a>
+        <a href="https://chat.whatsapp.com/CBlYZXLe9um2txk9baGpdh?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener noreferrer" class="btn accent" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🔗 REJOINDRE LE GROUPE OFFICIEL</a>
       </div>
 
       <div class="service-voice-card">
@@ -865,7 +860,7 @@ a{text-decoration:none;color:inherit}
   <section id="achatsPage" class="page">
     <h2 class="section-title">Mes Achats & Plans</h2>
     <div id="achatsList" class="history-list"></div>
-    <button class="btn secondaire" onclick="openPage('homePage')">RETOUR</button>
+    <button class="btn secondaire" onclick="openPage('homePage')" style="margin-top: 20px;">RETOUR</button>
   </section>
 
   <section id="teamPage" class="page">
@@ -882,54 +877,20 @@ a{text-decoration:none;color:inherit}
     <button class="btn secondaire" onclick="openPage('homePage')">RETOUR</button>
   </section>
 
+  <!-- SECTION RECHARGEMENT : MONTANT -> ENREGISTREMENT AUTO DANS L'HISTORIQUE -> OUVERTURE DIRECTE DU LIEN JÈKO -->
   <section id="rechargePage" class="page">
     <h2 class="section-title">Recharger mon Solde 💳</h2>
-    <p class="section-sub">Rechargement International Bénin en priorité, puis Côte d'Ivoire :</p>
-    
-    <!-- OPTION 1 (EN PREMIER) : RECHARGEMENT INTERNATIONAL BÉNIN (MTN BÉNIN) -->
-    <div class="box" style="margin-bottom: 20px; border-color: var(--vert-client); background: rgba(16,185,129,0.03);">
-      <h3 style="font-size: 16px; font-weight: 800; color: var(--vert-client); margin-bottom: 8px;">🇧🇯 Rechargement International — Bénin (MTN Bénin)</h3>
-      <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 16px; line-height: 1.4;">
-        Copiez le numéro MTN Bénin ci-dessous, effectuez votre transfert, puis saisissez le montant et la référence pour valider.
-      </p>
+    <p class="section-sub">Saisissez le montant à recharger, puis continuez vers Jèko pour finaliser votre paiement.</p>
 
-      <!-- Numéro MTN Bénin -->
-      <div class="copy-row" style="margin-bottom: 16px; background: rgba(0,0,0,0.4);">
-        <div>
-          <div class="lbl" style="color: var(--jaune);">💛 MTN Bénin</div>
-          <div class="val" id="numMtnBenin" data-raw="+2290151879952" style="font-size: 15px; color: var(--blanc);">+2290151879952</div>
-        </div>
-        <button class="copy-btn" data-src="numMtnBenin" onclick="copierDepuis(this)">Copier</button>
-      </div>
-
-      <div class="field">
-        <label>Montant effectivement transféré (FCFA)</label>
-        <input id="rechargeIntlAmount" type="number" placeholder="Ex: 10000" style="background: rgba(0,0,0,0.5); font-weight: 800; color: var(--jaune);">
-      </div>
-
-      <div class="field">
-        <label>ID de transaction ou Numéro émetteur</label>
-        <input id="rechargeIntlRef" type="text" placeholder="Ex: TXN-98421 ou votre numéro" style="background: rgba(0,0,0,0.5);">
-      </div>
-
-      <button class="btn vert" onclick="validerRechargeInternationale()" style="padding:16px;font-size:15px;">✅ J'AI EFFECTUÉ LE TRANSFERT (VALIDER)</button>
-    </div>
-
-    <!-- OPTION 2 (EN DEUXIÈME / EN BAS) : CÔTE D'IVOIRE (JEKO & PAIEMENT DIRECT) -->
-    <div class="box" style="border-color: var(--orange);">
-      <h3 style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 12px;">🇨🇮 Côte d'Ivoire : Paiement en Ligne</h3>
+    <div class="box" style="border-color: var(--vert-client);">
       <div class="field">
         <label>Montant de la recharge (FCFA)</label>
-        <div style="display:flex; gap:8px; margin-bottom:12px; flex-wrap: wrap;">
-          <button class="btn secondaire" onclick="setRechargeAmount(2500)" style="margin-top:0; padding:10px; flex:1;">2.500 F</button>
-          <button class="btn secondaire" onclick="setRechargeAmount(5500)" style="margin-top:0; padding:10px; flex:1;">5.500 F</button>
-          <button class="btn secondaire" onclick="setRechargeAmount(12500)" style="margin-top:0; padding:10px; flex:1;">12.500 F</button>
-          <button class="btn secondaire" onclick="setRechargeAmount(25000)" style="margin-top:0; padding:10px; flex:1;">25.000 F</button>
-        </div>
-        <input id="rechargeCustomAmount" type="number" placeholder="Ex : 5000" style="background: rgba(0,0,0,0.5); font-weight: 800; color: var(--jaune);">
+        <input id="rechargeAmountInput" type="number" min="100" step="any" placeholder="Ex : 5000" style="background:rgba(0,0,0,0.5);font-weight:800;color:var(--jaune);" onkeypress="handleRechargeKeyPress(event)">
       </div>
 
-      <button class="btn accent" onclick="validerEtPayerRecharge()" style="padding:16px;font-size:15px; margin-bottom:10px;">💳 PAYER VIA LE LIEN JEKO</button>
+      <button type="button" class="btn vert" onclick="continuerVersJeko()" style="padding:16px;font-size:15px;">
+        CONTINUER VERS LE PAIEMENT JÈKO →
+      </button>
     </div>
 
     <button class="btn secondaire" onclick="openPage('homePage')" style="margin-top:20px;">RETOUR À L'ACCUEIL</button>
@@ -1022,7 +983,7 @@ const db = firebase.firestore();
 const rtdb = firebase.database();
 
 const SITE_BASE_URL = "https://canalboxcom.github.io/-mon-site-/";
-const JEKO_PAYMENT_URL = "https://pay.jeko.africa/pl/d95bfc0e-e246-4947-ac8c-aaa4e5614f16";
+const JEKO_PAYMENT_URL = "https://pay.jeko.africa/pl/8b6761df-c44c-4f84-92f2-4200b1ee2a46";
 
 const SVG_BOX = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='120' viewBox='0 0 200 120'><rect width='200' height='120' fill='%231a2232'/><circle cx='100' cy='60' r='45' fill='%23FF6B00' opacity='0.2'/><path d='M70,50 L130,50 L130,75 L70,75 Z' fill='%23E00072'/><text x='100' y='67' font-family='Arial' font-weight='bold' font-size='12' fill='%23FFFFFF' text-anchor='middle'>CANALBOX</text><circle cx='85' cy='42' r='3' fill='%23FFB800'/><circle cx='100' cy='42' r='3' fill='%2310B981'/><circle cx='115' cy='42' r='3' fill='%23FFB800'/></svg>";
 
@@ -1882,68 +1843,43 @@ function mettreAJourMethodesRetrait() {
   selMethod.innerHTML = reseaux.map(r => `<option value="${r.id}">${r.nom}</option>`).join('');
 }
 
-function setRechargeAmount(amount) {
-  const inp = document.getElementById('rechargeCustomAmount');
-  if (inp) inp.value = amount;
+function handleRechargeKeyPress(e) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    continuerVersJeko();
+  }
 }
 
-function validerEtPayerRecharge() {
-  const inp = document.getElementById('rechargeCustomAmount');
-  const montant = parseFloat(inp ? inp.value : 0);
+function continuerVersJeko() {
+  const inp = document.getElementById('rechargeAmountInput');
+  const montant = parseFloat(inp ? inp.value : '');
 
   if (!montant || montant <= 0) {
-    toast("⚠️ Veuillez saisir un montant de recharge valide.");
+    toast("⚠️ Veuillez saisir un montant valide à recharger.");
+    if (inp) inp.focus();
     return;
   }
 
-  const nouvelleRecharge = {
-    montant: montant,
-    phone: utilisateur ? utilisateur.phone : '',
-    methode: 'Paiement en ligne Jeko',
-    txId: 'RECH-' + Date.now(),
-    date: new Date().toISOString(),
-    statut: 'En attente'
-  };
-
-  historiqueRecharges.unshift(nouvelleRecharge);
-  sauvegarderTout();
-
-  toast("Recharge enregistrée. Redirection vers le paiement...");
-  window.open(JEKO_PAYMENT_URL, '_blank');
-  openPage('historyPage');
-}
-
-function validerRechargeInternationale() {
-  const inpAmount = document.getElementById('rechargeIntlAmount');
-  const inpRef = document.getElementById('rechargeIntlRef');
-  const montant = parseFloat(inpAmount ? inpAmount.value : 0);
-  const refTx = inpRef ? inpRef.value.trim() : '';
-
-  if (!montant || montant <= 0) {
-    toast("⚠️ Veuillez saisir le montant transféré.");
-    return;
-  }
-  if (!refTx) {
-    toast("⚠️ Veuillez saisir votre ID de transaction ou numéro émetteur.");
-    return;
+  if (utilisateur) {
+    historiqueRecharges.unshift({
+      montant: montant,
+      phone: utilisateur.phone || '',
+      methode: 'Jèko',
+      txId: 'JEKO-' + Date.now(),
+      lien: JEKO_PAYMENT_URL,
+      date: new Date().toISOString(),
+      statut: 'En attente'
+    });
+    sauvegarderTout();
   }
 
-  const nouvelleRecharge = {
-    montant: montant,
-    phone: utilisateur ? utilisateur.phone : '',
-    methode: 'Dépôt International (MTN Bénin)',
-    txId: refTx,
-    date: new Date().toISOString(),
-    statut: 'En attente'
-  };
+  if (inp) inp.value = '';
+  toast(`✅ Recharge de ${formatArgent(montant)} enregistrée dans l'historique. Redirection vers Jèko...`);
 
-  historiqueRecharges.unshift(nouvelleRecharge);
-  sauvegarderTout();
-
-  toast("✅ Demande de recharge internationale transmise. Validation en cours par le support.");
-  inpAmount.value = '';
-  inpRef.value = '';
-  openPage('historyPage');
+  const ongletJeko = window.open(JEKO_PAYMENT_URL, '_blank', 'noopener,noreferrer');
+  if (!ongletJeko) {
+    window.location.href = JEKO_PAYMENT_URL;
+  }
 }
 
 function openPage(pageId) {
@@ -1965,12 +1901,11 @@ function openPage(pageId) {
   if (pageId === 'tradingPage') chargerPageTrading();
   if (pageId === 'appleGamePage') chargerPageAppleGame();
   if (pageId === 'rechargePage') {
-    const inp = document.getElementById('rechargeCustomAmount');
-    if (inp) inp.value = '';
-    const inpIntl = document.getElementById('rechargeIntlAmount');
-    if (inpIntl) inpIntl.value = '';
-    const inpRef = document.getElementById('rechargeIntlRef');
-    if (inpRef) inpRef.value = '';
+    const inp = document.getElementById('rechargeAmountInput');
+    if (inp) {
+      inp.value = '';
+      setTimeout(() => inp.focus(), 100);
+    }
   }
   if (pageId === 'linkPage') {
     mettreAJourMethodesLien();
