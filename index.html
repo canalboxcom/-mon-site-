@@ -451,6 +451,36 @@ a{text-decoration:none;color:inherit}
   line-height: 1.4;
 }
 
+.payment-method-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.payment-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.payment-option.active {
+  border-color: #00A8E8;
+  background: rgba(0, 168, 232, 0.12);
+  box-shadow: 0 0 0 3px rgba(0, 168, 232, 0.15);
+}
+.payment-option input[type="radio"] {
+  accent-color: #00A8E8;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
 #pushNotificationBanner{position:fixed;top:-120px;left:16px;right:16px;background:var(--bg-card);border:1px solid var(--jaune);padding:14px 18px;border-radius:18px;box-shadow:var(--ombre-orange);z-index:99999;transition:top .4s cubic-bezier(0.175,0.885,0.32,1.275);display:flex;align-items:center;gap:14px}
 #pushNotificationBanner.show{top:20px}
 .push-icon{width:46px;height:46px;border-radius:12px;background:var(--gradient-gold);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;color:var(--bg-main);font-weight:900}
@@ -618,7 +648,7 @@ a{text-decoration:none;color:inherit}
       <div class="quick-card" onclick="openPage('withdrawPage')"><div class="quick-icon">💸</div><strong>Retirer</strong><p>Retirer mes gains (15% frais)</p></div>
       <div class="quick-card" onclick="openPage('teamPage')"><div class="quick-icon">👥</div><strong>Mon Équipe</strong><p>Parrainage & filleuls</p></div>
       <div class="quick-card" onclick="openPage('historyPage')"><div class="quick-icon">📋</div><strong>Historique</strong><p>Recharges & Retraits</p></div>
-      <div class="quick-card" onclick="openPage('servicePage')"><div class="quick-icon">📞</div><strong>Service Client</strong><p>Support VIP 24/7</p></div>
+      <div class="quick-card" onclick="openPage('servicePage')"><div class="quick-icon">📞</div><strong>Service Client</strong><p>Support WhatsApp 24/7</p></div>
       <div class="quick-card" onclick="openPage('accountPage')"><div class="quick-icon">👤</div><strong>Mon Compte</strong><p>Profil & déconnexion</p></div>
     </div>
   </section>
@@ -788,20 +818,14 @@ a{text-decoration:none;color:inherit}
     <div class="service-green-box">
       <div style="text-align:center;margin-bottom:18px">
         <div style="width:70px;height:70px;margin:0 auto 12px;border-radius:50%;background:rgba(16,185,129,0.15);display:flex;align-items:center;justify-content:center;font-size:32px;border:2px solid var(--vert-client)">💬</div>
-        <h2 class="section-title" style="color:var(--vert-client);font-size:24px">Service Client & Groupe VIP</h2>
-        <p style="color:var(--texte-gris);font-size:13px;margin-top:4px">Assistance instantanée WhatsApp, groupe officiel & validation de recharges</p>
+        <h2 class="section-title" style="color:var(--vert-client);font-size:24px">Service Client WhatsApp</h2>
+        <p style="color:var(--texte-gris);font-size:13px;margin-top:4px">Assistance instantanée WhatsApp & validation de recharges</p>
       </div>
 
-      <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--vert-client); border-radius: 16px; padding: 18px; margin-bottom: 16px; text-align: center;">
+      <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--vert-client); border-radius: 16px; padding: 18px; margin-bottom: 20px; text-align: center;">
         <div style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 6px;">💬 Discuter avec le Service Client</div>
         <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 14px;">Contactez directement notre équipe support sur WhatsApp.</p>
-        <a href="https://wa.me/message/IBXO4CCYSPBWL1" target="_blank" rel="noopener noreferrer" class="btn vert" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🚀 OUVRIR LE SUPPORT WHATSAPP</a>
-      </div>
-
-      <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--jaune); border-radius: 16px; padding: 18px; margin-bottom: 20px; text-align: center;">
-        <div style="font-size: 16px; font-weight: 800; color: var(--jaune); margin-bottom: 6px;">👥 Rejoindre le Groupe WhatsApp VIP</div>
-        <p style="font-size: 12px; color: var(--texte-gris); margin-bottom: 14px;">Échangez avec la communauté et recevez toutes les actualités.</p>
-        <a href="https://chat.whatsapp.com/CBlYZXLe9um2txk9baGpdh?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener noreferrer" class="btn accent" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🔗 REJOINDRE LE GROUPE OFFICIEL</a>
+        <a href="https://wa.me/message/IBXO4CCYSPBWL1" target="_blank" rel="noopener noreferrer" class="btn vert" style="display: block; padding: 14px; font-size: 14px; text-decoration: none;">🚀 OUVRIR LE SERVICE WHATSAPP</a>
       </div>
 
       <div class="service-voice-card">
@@ -845,12 +869,12 @@ a{text-decoration:none;color:inherit}
   </section>
 
   <section id="investPage" class="page">
-    <h2 class="section-title">Investissements VIP</h2>
-    <p class="section-sub">Chaque plan d'une durée de 60 jours ne peut être souscrit qu'une seule fois. Vous devez progresser vers le plan supérieur (ex: après 2500, passez à 5500).</p>
+    <h2 class="section-title">💰 Revenus d'Investissement 💰</h2>
+    <p class="section-sub">Investissez et gagnez chaque jour selon votre mise ! Chaque plan d'une durée de 60 jours ne peut être souscrit qu'une seule fois. Vous devez progresser vers le plan supérieur.</p>
     
     <div class="invest-banner">
-      <h3>CANALBOX FIBRE</h3>
-      <p>L'INTERNET TRÈS HAUT DÉBIT & FORMULES RENDEMENT VIP</p>
+      <h3>REVENUS D'INVESTISSEMENT</h3>
+      <p>Votre investissement, vos revenus quotidiens !</p>
     </div>
 
     <div class="vip-grid" id="vipInvest"></div>
@@ -877,19 +901,35 @@ a{text-decoration:none;color:inherit}
     <button class="btn secondaire" onclick="openPage('homePage')">RETOUR</button>
   </section>
 
-  <!-- SECTION RECHARGEMENT : MONTANT -> ENREGISTREMENT AUTO DANS L'HISTORIQUE -> OUVERTURE DIRECTE DU LIEN JÈKO -->
+  <!-- SECTION RECHARGEMENT : MONTANT -> SÉLECTION WAVE -> ENREGISTREMENT AUTO DANS L'HISTORIQUE -> PAIEMENT DIRECT SUR WAVE -->
   <section id="rechargePage" class="page">
-    <h2 class="section-title">Recharger mon Solde 💳</h2>
-    <p class="section-sub">Saisissez le montant à recharger, puis continuez vers Jèko pour finaliser votre paiement.</p>
+    <h2 class="section-title">Recharger mon Solde 🌊</h2>
+    <p class="section-sub">Saisissez le montant souhaité et validez avec Wave pour payer directement sur votre compte Wave.</p>
 
-    <div class="box" style="border-color: var(--vert-client);">
+    <div class="box" style="border-color: #00A8E8;">
       <div class="field">
         <label>Montant de la recharge (FCFA)</label>
         <input id="rechargeAmountInput" type="number" min="100" step="any" placeholder="Ex : 5000" style="background:rgba(0,0,0,0.5);font-weight:800;color:var(--jaune);" onkeypress="handleRechargeKeyPress(event)">
       </div>
 
-      <button type="button" class="btn vert" onclick="continuerVersJeko()" style="padding:16px;font-size:15px;">
-        CONTINUER VERS LE PAIEMENT JÈKO →
+      <div class="field">
+        <label>Moyen de paiement</label>
+        <div class="payment-method-grid">
+          <label class="payment-option active" onclick="selectWaveRechargeMethod()">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span style="font-size:22px;">🌊</span>
+              <div>
+                <div style="font-weight:800;font-size:14px;color:var(--blanc);">Wave Mobile Money</div>
+                <div style="font-size:11px;color:var(--texte-gris);">Paiement direct via le lien Wave officiel</div>
+              </div>
+            </div>
+            <input type="radio" name="rechargeMethod" value="wave" checked>
+          </label>
+        </div>
+      </div>
+
+      <button type="button" class="btn" onclick="continuerVersWave()" style="padding:16px;font-size:15px;background:linear-gradient(135deg,#00A8E8 0%,#0077CC 100%);color:#FFFFFF;font-weight:800;">
+        PAYER DIRECTEMENT SUR WAVE →
       </button>
     </div>
 
@@ -983,20 +1023,19 @@ const db = firebase.firestore();
 const rtdb = firebase.database();
 
 const SITE_BASE_URL = "https://canalboxcom.github.io/-mon-site-/";
-const JEKO_PAYMENT_URL = "https://pay.jeko.africa/pl/8b6761df-c44c-4f84-92f2-4200b1ee2a46";
+const WAVE_PAYMENT_URL = "https://pay.wave.com/m/M_ci_J4adUr-46MBz/c/ci/";
 
 const SVG_BOX = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='120' viewBox='0 0 200 120'><rect width='200' height='120' fill='%231a2232'/><circle cx='100' cy='60' r='45' fill='%23FF6B00' opacity='0.2'/><path d='M70,50 L130,50 L130,75 L70,75 Z' fill='%23E00072'/><text x='100' y='67' font-family='Arial' font-weight='bold' font-size='12' fill='%23FFFFFF' text-anchor='middle'>CANALBOX</text><circle cx='85' cy='42' r='3' fill='%23FFB800'/><circle cx='100' cy='42' r='3' fill='%2310B981'/><circle cx='115' cy='42' r='3' fill='%23FFB800'/></svg>";
 
 const PLANS = [
-  ['VIP0 - Leghorn Chicken', 2500, 100, SVG_BOX, "https://direct.kkiapay.me/51965/Leghoron%20chiken-qZeIIageg"],
-  ['VIP0+ - Muscovy Duck', 5500, 175, SVG_BOX, "https://direct.kkiapay.me/51965/Muscovy%20duck-AHNvISUOe"],
-  ['VIP1 - Pekin Duck', 12500, 400, SVG_BOX, "https://direct.kkiapay.me/51965/Pekin%20duck-wslNc21Md"],
-  ['VIP2 - Uda Sheep', 25000, 800, SVG_BOX, "https://direct.kkiapay.me/51965/Ida%20sheep-toMQc5RQ9"],
-  ['VIP3 - Suffolk Sheep', 50000, 1600, SVG_BOX, "https://direct.kkiapay.me/51965/Suffolk%20sheep-I5KLmNhTs"],
-  ['VIP4 - Autruche', 100000, 3200, SVG_BOX, "https://direct.kkiapay.me/51965/Autruche-rR2HZfmif"],
-  ['VIP5 - Vache laitière', 200000, 6400, SVG_BOX, "https://direct.kkiapay.me/51965/Vache%20laitiere-f1k4kLaJo"],
-  ['VIP6 - Chameau', 500000, 16000, SVG_BOX, "https://direct.kkiapay.me/51965/Chameau-BHdbOxD4Q"],
-  ['VIP7 - Plan Ultime', 1000000, 32000, SVG_BOX, "https://direct.kkiapay.me/51965/Plan%20ultime-7b7wC9HoY"]
+  ['Plan 5 000 F', 5000, 1000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 10 000 F', 10000, 2000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 20 000 F', 20000, 3000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 50 000 F', 50000, 5000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 100 000 F', 100000, 10000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 200 000 F', 200000, 20000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 300 000 F', 300000, 30000, SVG_BOX, WAVE_PAYMENT_URL],
+  ['Plan 500 000 F', 500000, 50000, SVG_BOX, WAVE_PAYMENT_URL]
 ];
 
 const RESEAUX_PAR_PAYS = {
@@ -1691,7 +1730,7 @@ function rendrePlans() {
             <img src="${p[3]}" alt="Offre VIP">
           </div>
           <div class="vip-name">${p[0]}</div>
-          <div class="vip-amount">${p[1].toLocaleString('fr-FR')} F</div>
+          <div class="vip-amount">${p[1].toLocaleString('fr-FR')} F CFA</div>
           <div class="vip-details">⏳ 60 jours</div>
           <div class="vip-income">+${p[2].toLocaleString('fr-FR')} F / jour</div>
           <button class="btn secondaire" disabled style="opacity:0.6;cursor:not-allowed">Plan déjà acquis (Passez au supérieur)</button>
@@ -1700,11 +1739,11 @@ function rendrePlans() {
       return `
         <div class="vip-card" onclick="investirPlan(${i})">
           <div class="vip-card-img-box">
-            <span class="vip-card-badge">OFFICIEL</span>
+            <span class="vip-card-badge">REVENUS QUOTIDIENS</span>
             <img src="${p[3]}" alt="Offre VIP">
           </div>
           <div class="vip-name">${p[0]}</div>
-          <div class="vip-amount">${p[1].toLocaleString('fr-FR')} F</div>
+          <div class="vip-amount">${p[1].toLocaleString('fr-FR')} F CFA</div>
           <div class="vip-details">⏳ 60 jours</div>
           <div class="vip-income">+${p[2].toLocaleString('fr-FR')} F / jour</div>
           <button class="btn accent">Souscrire</button>
@@ -1843,19 +1882,26 @@ function mettreAJourMethodesRetrait() {
   selMethod.innerHTML = reseaux.map(r => `<option value="${r.id}">${r.nom}</option>`).join('');
 }
 
+function selectWaveRechargeMethod() {
+  const radio = document.querySelector('input[name="rechargeMethod"][value="wave"]');
+  if (radio) radio.checked = true;
+  document.querySelectorAll('.payment-option').forEach(el => el.classList.add('active'));
+}
+
 function handleRechargeKeyPress(e) {
   if (e.key === 'Enter') {
     e.preventDefault();
-    continuerVersJeko();
+    continuerVersWave();
   }
 }
 
-function continuerVersJeko() {
+function continuerVersWave() {
+  selectWaveRechargeMethod();
   const inp = document.getElementById('rechargeAmountInput');
   const montant = parseFloat(inp ? inp.value : '');
 
   if (!montant || montant <= 0) {
-    toast("⚠️ Veuillez saisir un montant valide à recharger.");
+    toast("⚠️ Veuillez saisir un montant valide à recharger avec Wave.");
     if (inp) inp.focus();
     return;
   }
@@ -1864,9 +1910,9 @@ function continuerVersJeko() {
     historiqueRecharges.unshift({
       montant: montant,
       phone: utilisateur.phone || '',
-      methode: 'Jèko',
-      txId: 'JEKO-' + Date.now(),
-      lien: JEKO_PAYMENT_URL,
+      methode: 'Wave',
+      txId: 'WAVE-' + Date.now(),
+      lien: WAVE_PAYMENT_URL,
       date: new Date().toISOString(),
       statut: 'En attente'
     });
@@ -1874,11 +1920,11 @@ function continuerVersJeko() {
   }
 
   if (inp) inp.value = '';
-  toast(`✅ Recharge de ${formatArgent(montant)} enregistrée dans l'historique. Redirection vers Jèko...`);
+  toast(`🌊 Recharge Wave de ${formatArgent(montant)} enregistrée. Ouverture du paiement Wave...`);
 
-  const ongletJeko = window.open(JEKO_PAYMENT_URL, '_blank', 'noopener,noreferrer');
-  if (!ongletJeko) {
-    window.location.href = JEKO_PAYMENT_URL;
+  const ongletWave = window.open(WAVE_PAYMENT_URL, '_blank', 'noopener,noreferrer');
+  if (!ongletWave) {
+    window.location.href = WAVE_PAYMENT_URL;
   }
 }
 
@@ -1901,6 +1947,7 @@ function openPage(pageId) {
   if (pageId === 'tradingPage') chargerPageTrading();
   if (pageId === 'appleGamePage') chargerPageAppleGame();
   if (pageId === 'rechargePage') {
+    selectWaveRechargeMethod();
     const inp = document.getElementById('rechargeAmountInput');
     if (inp) {
       inp.value = '';
@@ -2175,7 +2222,7 @@ function investirPlan(i) {
   }
 
   if (solde < montant) { 
-    toast("Solde insuffisant. Veuillez recharger."); 
+    toast("Solde insuffisant. Veuillez recharger avec Wave."); 
     openPage('rechargePage'); 
     return; 
   }
@@ -2185,7 +2232,7 @@ function investirPlan(i) {
   sauvegarderTout();
   mettreAJourAccueil();
   rendrePlans();
-  toast(`Plan ${nom} souscrit avec succès ! (Durée : 60 jours)`);
+  toast(`Plan ${nom} souscrit avec succès ! (+${gain.toLocaleString('fr-FR')} F / jour)`);
   openPage('achatsPage');
 }
 
@@ -2290,7 +2337,7 @@ function afficherHistorique() {
     const cls = (st === 'Validé' || st === 'Actif' || st === 'Gagné') ? 'status-success' : (st === 'Refusé' || st === 'Perdu' ? 'status-cancel' : 'status-pending');
     let titre, signe, cm;
     if (it.type === 'recharge') {
-      titre = it.methode === 'parrainage' ? '🎁 Bonus de Parrainage (10%)' : ('💳 ' + esc(it.methode || 'Recharge'));
+      titre = it.methode === 'parrainage' ? '🎁 Bonus de Parrainage (10%)' : ('🌊 ' + esc(it.methode || 'Wave'));
       signe = '+'; cm = 'amount-plus';
     }
     else { 
@@ -2335,7 +2382,7 @@ function executerTrade(direction) {
   }
 
   if (solde < montant) {
-    toast("❌ Solde insuffisant ! Redirection vers la recharge.");
+    toast("❌ Solde insuffisant ! Redirection vers la recharge Wave.");
     openPage('rechargePage');
     return;
   }
@@ -2424,7 +2471,7 @@ function demarrerPartieApple() {
     return;
   }
   if (solde < montant) {
-    toast("❌ Solde insuffisant ! Veuillez recharger.");
+    toast("❌ Solde insuffisant ! Veuillez recharger avec Wave.");
     openPage('rechargePage');
     return;
   }
